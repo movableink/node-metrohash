@@ -1,0 +1,24 @@
+binding.gyp
+  6f72d56cd57635d7 5-13,17-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "1e55230bb3c5b3313f0ffd3255101f2197df1d56",
+  "prompts": {
+    "6f72d56cd57635d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "90488092-4d59-4035-95d8-dd4fef36bb4f",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Duncan Schulze",
+      "messages": [],
+      "total_additions": 13,
+      "total_deletions": 1,
+      "accepted_lines": 13,
+      "overriden_lines": 0,
+      "messages_url": "https://git-ai.k8s.misrv.net/cas/f5f14f1265ae010c0affc7b1ce08f673cadcd8ebddfa90a15ad2565c9fcc5d8e"
+    }
+  }
+}
