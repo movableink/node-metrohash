@@ -1,0 +1,24 @@
+.github/workflows/test.yml
+  18d386af4f94830e 1-24,26,28-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "1de97ac6fc8450480e0980d826e95685bcded481",
+  "prompts": {
+    "18d386af4f94830e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1e7551ee-0064-474c-aed9-e5dfd7a4eeb2",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Duncan Schulze",
+      "messages": [],
+      "total_additions": 38,
+      "total_deletions": 0,
+      "accepted_lines": 36,
+      "overriden_lines": 2,
+      "messages_url": "https://git-ai.k8s.misrv.net/cas/a5fe155d69fa31473d7b40f21a7ca68592850c785e062ffc48c823d8e82668a7"
+    }
+  }
+}
